@@ -1,5 +1,6 @@
 Welcome to the Selva framework wiki!
 
+* [[Run the example application]]
 * [[Maven Repository]]
 * [[Resources on Class Path]]
 * [issues](https://github.com/chibat/selva/issues)
