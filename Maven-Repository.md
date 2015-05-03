@@ -17,7 +17,7 @@ This is for Normal Servlet Container.
 
 ```
 dependencies {
-  compile 'io.github.chibat:selva-core:0.0.0'
+  compile 'io.github.chibat:selva-core:0.0.1'
 }
 ```
 
@@ -26,6 +26,6 @@ This is for Jetty Embedded Application.
 
 ```
 dependencies {
-  compile 'io.github.chibat:selva-jetty:0.0.0'
+  compile 'io.github.chibat:selva-jetty:0.0.1'
 }
 ```
