@@ -12,6 +12,6 @@ Also, Execute the command following.
 This command make a executable jar.
 ```
 $ gradlew selva-example:jar
-$ java -Dfile.encoding=UTF-8 -jar selva-example/build/libs/selva-example-0.0.0.jar
+$ java -Dfile.encoding=UTF-8 -jar selva-example/build/libs/selva-example-0.0.1.jar
 ```
 If you use Windows, directory separator is `\`.
