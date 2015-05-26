@@ -19,7 +19,7 @@ dependencies {
 }
 ```
 
-[ ![Download](https://api.bintray.com/packages/chibat/maven/selva/images/download.svg) ](https://bintray.com/chibat/maven/selva-core/_latestVersion)
+[ ![Download](https://api.bintray.com/packages/chibat/maven/selva-core/images/download.svg) ](https://bintray.com/chibat/maven/selva-core/_latestVersion)
 
 ## selva-jetty
 This is for Jetty Embedded Application.
@@ -31,4 +31,4 @@ dependencies {
 ```
 
 
-[ ![Download](https://api.bintray.com/packages/chibat/maven/selva/images/download.svg) ](https://bintray.com/chibat/maven/selva-jetty/_latestVersion)
+[ ![Download](https://api.bintray.com/packages/chibat/maven/selva-jetty/images/download.svg) ](https://bintray.com/chibat/maven/selva-jetty/_latestVersion)
